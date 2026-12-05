@@ -19,6 +19,10 @@ Embed security controls in system structure, trust decisions, data flows, and op
 - **ARC-161** — Threat modeling must be refreshed after significant changes to exposure, identity, data classification, integration, or tenancy.
 - **ARC-162** — Break-glass access must be time-bound, logged, reviewed, and separated from normal administration.
 
+## Credential and Authentication Assurance
+
+Architecture reviews MUST establish identity ownership, local password-store approval, MFA coverage, recovery and emergency-access design, and trusted assurance enforcement under [BE-181–200](../volume-03-backend-engineering/12-password-security-credential-lifecycle-and-mfa.md). Privileged human and remote production access require MFA; other users follow documented risk and policy. Delegated identity does not remove the need to verify provider controls.
+
 ## Review Questions
 
 - What is trusted, and why?

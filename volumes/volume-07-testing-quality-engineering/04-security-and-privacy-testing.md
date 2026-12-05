@@ -27,3 +27,6 @@
 - **TST-093** — Remediation verification must reproduce the original issue and test likely bypass variants.
 - **TST-094** — Production security testing must use approved safeguards and must not place users, data, or availability at uncontrolled risk.
 - **TST-095** — Security testing tools and payloads must be authorized, controlled, and retained according to policy.
+## Credential and MFA Verification
+
+Under [BE-181–200](../volume-03-backend-engineering/12-password-security-credential-lifecycle-and-mfa.md), verify applicable hashing configuration, legacy rehash/reset, absence of plaintext credentials, reset/OTP replay resistance, MFA bypass via alternate routes, recovery, assurance freshness, and session revocation. Use synthetic accounts; do not expose real secrets in evidence.

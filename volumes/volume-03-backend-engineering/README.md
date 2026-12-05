@@ -22,9 +22,11 @@ These standards apply to HTTP APIs, internal services, integration endpoints, ba
 10. [Backend Review Checklist](10-backend-review-checklist.md)
 11. [Authentication Abuse, Rate Limiting, and Automated Traffic Protection](11-authentication-abuse-rate-limiting.md)
 
+12. [Password Security, Credential Lifecycle and Multi-Factor Authentication](12-password-security-credential-lifecycle-and-mfa.md)
+
 ## Rule Namespace
 
-Rules in this volume use the `BE` prefix. The completed rule set covers `BE-001` through `BE-180`.
+Rules in this volume use the `BE` prefix. The completed rule set covers `BE-001` through `BE-200`.
 
 ## Core Position
 
