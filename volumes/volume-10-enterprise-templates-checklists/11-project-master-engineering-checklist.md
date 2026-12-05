@@ -42,6 +42,18 @@ Use this as the final cross-volume gate. Detailed evidence SHOULD link to the ap
 - [ ] Critical/high findings are remediated or formally risk-accepted.
 - [ ] Audit logging covers privileged and sensitive actions.
 
+## Nine-Point Security Baseline
+- [ ] XSS: context-aware escaping/sanitization and negative tests (FE-047–048, TST-079).
+- [ ] SQL injection: parameterized queries and negative tests (DB-039, BE-125, TST-078).
+- [ ] Password hashing: approved adaptive salted verifiers or verified delegated identity controls (BE-181–188).
+- [ ] IDOR/BOLA: cross-user and cross-tenant object authorization tests (BE-028–031, TST-080).
+- [ ] Secrets: protected injection, rotation and scanning (ARC-157, BE-093–095, TST-075).
+- [ ] Backups: successful isolated restore and application/data integrity evidence (SRE-124–125).
+- [ ] CSRF: protection appropriate to ambient credentials and negative tests (BE-130, FE-055, TST-079).
+- [ ] MFA: privileged human and remote production coverage, risk-based user coverage, recovery and bypass tests (BE-191–200).
+- [ ] Broken access control: server-side deny-by-default, function and object authorization, negative tests (ARC-153, BE-028–038, TST-077).
+- [ ] Applicability, evidence and approved exceptions recorded; see [BE-181–200](../volume-03-backend-engineering/12-password-security-credential-lifecycle-and-mfa.md).
+
 ## Performance Engineering — 31-Point Catalog
 - [ ] All 31 controls in [Performance Engineering](../../PERFORMANCE-ENGINEERING.md) have applicability/status and owner recorded; Not Applicable and exceptions have rationale.
 - [ ] Frontend loading, image formats, duplicate calls, debounce, lazy loading, code splitting, list virtualization, fonts, re-renders, and third-party scripts are measured and optimized where relevant.
