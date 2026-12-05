@@ -80,6 +80,24 @@ For every new project:
 - AI-generated output MUST NOT bypass normal software engineering, security, authorization, testing, or change-control requirements.
 - Repositories MUST follow `AI-DEVELOPMENT-TOOL-HYGIENE.md`: unnecessary development-assistant attribution/artifacts and unapproved AI dependencies MUST NOT be committed; legitimate product AI usage and human/legal provenance MUST be preserved.
 
+## Non-Negotiable Security Controls — Nine-Point Baseline
+
+Every project MUST assess the following controls and provide evidence for applicable requirements. Non-applicability and approved exceptions must be documented; this baseline does not replace the full security standards.
+
+| Control | Normative references |
+|---|---|
+| XSS | FE-047–048, TST-079 |
+| SQL Injection | DB-039, BE-125, TST-078 |
+| Password hashing | BE-181–188 |
+| IDOR / BOLA | BE-028–031, TST-077, TST-080 |
+| Secrets | ARC-157, BE-093–095, TST-075 |
+| Backup restoration | SRE-124–125 |
+| CSRF | BE-130, FE-055, TST-079 |
+| MFA | BE-191–200 |
+| Broken access control | ARC-153, BE-028–038, TST-077 |
+
+See [Password Security, Credential Lifecycle and MFA](volumes/volume-03-backend-engineering/12-password-security-credential-lifecycle-and-mfa.md) and the [Project Master Engineering Checklist](volumes/volume-10-enterprise-templates-checklists/11-project-master-engineering-checklist.md).
+
 ## Governance
 
 Normative requirements use stable rule identifiers. Deviations require a documented exception with owner, rationale, risk, compensating controls, and expiry/review date. Changes to the playbook should be proposed through pull requests and reviewed before merging into the default branch.
