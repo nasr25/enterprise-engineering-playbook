@@ -18,6 +18,12 @@ Use this checklist for new backend services, major API changes, integrations, ba
 - Secrets are externalized and access is least-privileged.
 - Sensitive operations are auditable.
 
+## Credential Security and MFA
+
+- Local password verifiers use approved adaptive salted hashing, documented parameters and safe migration; federated passwords are not persisted.
+- Privileged human and remote production access enforce MFA across all entry points; recovery, step-up, assurance claims and emergency access are tested.
+- Credential and MFA evidence satisfies [BE-181–200](12-password-security-credential-lifecycle-and-mfa.md).
+
 ## Data and Transactions
 
 - Data ownership and transaction boundaries are explicit.
