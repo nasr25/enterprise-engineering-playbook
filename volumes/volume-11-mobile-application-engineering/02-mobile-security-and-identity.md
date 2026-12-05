@@ -35,6 +35,10 @@ Rules `MOB-026`–`MOB-055`.
 - `MOB-054` Security testing SHOULD include applicable static, dependency, secret, runtime, API, and mobile-specific assessments.
 - `MOB-055` Critical/high security findings MUST be remediated or formally risk-accepted before production release.
 
+## Credential and MFA Assurance
+
+Apply [BE-181–200](../volume-03-backend-engineering/12-password-security-credential-lifecycle-and-mfa.md) to mobile authentication and recovery flows. Local biometric unlock MUST NOT be represented as server-verified MFA without a trusted, validated authentication protocol. Test alternate entry paths, deep links, session restoration, and recovery against required assurance.
+
 ## Review Evidence
 
 Threat model, authentication/session design, secure-storage design, network configuration, deep-link validation, SDK inventory, mobile security test results, and exception records.
