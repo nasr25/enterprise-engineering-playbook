@@ -30,3 +30,7 @@
 ## Credential and MFA Verification
 
 Under [BE-181–200](../volume-03-backend-engineering/12-password-security-credential-lifecycle-and-mfa.md), verify applicable hashing configuration, legacy rehash/reset, absence of plaintext credentials, reset/OTP replay resistance, MFA bypass via alternate routes, recovery, assurance freshness, and session revocation. Use synthetic accounts; do not expose real secrets in evidence.
+
+## Independent Adversarial Verification
+
+Apply [ASD-001–005](../../AI-GENERATED-CODE-SECURITY.md) to security invariants, meaningful negative assertions, backdoor review and risk-based fuzz/property/differential testing. Validate actual implementation independently of generated claims.
