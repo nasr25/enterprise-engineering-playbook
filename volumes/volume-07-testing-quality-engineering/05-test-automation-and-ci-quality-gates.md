@@ -27,3 +27,7 @@
 - **TST-118** — Generated test code must meet the same review, security, determinism, and maintenance standards as handwritten tests.
 - **TST-119** — CI secrets and test credentials must be least-privileged, isolated, rotated, and excluded from output.
 - **TST-120** — Quality-gate configuration changes must be reviewed and auditable.
+
+## Deferred External Security Verification
+
+Under [ASD-011–020](../../AI-GENERATED-CODE-SECURITY.md), TST-105–107 checks unavailable in development may be assigned to a later protected security gate only through an approved stage matrix. Local mandatory checks remain enforced; pending external evidence is not a pass and blocks production promotion unless formally risk-accepted.
