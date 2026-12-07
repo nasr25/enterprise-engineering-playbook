@@ -34,3 +34,6 @@ Require measurable backend efficiency and defense-in-depth against common server
 - Threat model and abuse cases
 - Security test results
 - Dependency and endpoint inventory
+## Independent Secure-Code Validation
+
+Apply [ASD-001–010](../../AI-GENERATED-CODE-SECURITY.md) to backend changes, hidden routes, authorization invariants, dependency integrity and security-gate protection. External verification follows ASD-011–020 without weakening local secure coding requirements.

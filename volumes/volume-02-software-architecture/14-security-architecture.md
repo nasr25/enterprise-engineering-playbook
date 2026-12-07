@@ -30,3 +30,7 @@ Architecture reviews MUST establish identity ownership, local password-store app
 - Which operations require authorization?
 - What happens when the identity provider, policy engine, or secret store is unavailable?
 - Can one tenant, service, or operator access another party's data?
+
+## Zero-Day Resilience
+
+Apply [ASD-021–027](../../AI-GENERATED-CODE-SECURITY.md) to trust boundaries, tier compromise, restricted egress, runtime detection, containment and emergency mitigation. Document residual risk; no architecture guarantees zero-day immunity.

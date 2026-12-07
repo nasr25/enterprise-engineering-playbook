@@ -42,3 +42,7 @@ Apply [BE-181–200](../volume-03-backend-engineering/12-password-security-crede
 ## Review Evidence
 
 Threat model, authentication/session design, secure-storage design, network configuration, deep-link validation, SDK inventory, mobile security test results, and exception records.
+
+## Secure Development and Release Evidence
+
+Apply [ASD-001–027](../../AI-GENERATED-CODE-SECURITY.md) to mobile code, dependencies, signing and release pipelines. External verification may be deferred from local development but required evidence must be satisfied before production/store promotion.

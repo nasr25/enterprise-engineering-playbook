@@ -98,6 +98,13 @@ Use this as the final cross-volume gate. Detailed evidence SHOULD link to the ap
 - [ ] Assistant-specific hidden files, prompts, transcripts, caches, session state, and local tool artifacts are excluded unless explicitly required and reviewed.
 - [ ] Any retained AI reference is either approved product functionality or has a documented exception; legitimate human authorship, licensing, provenance, and audit evidence are preserved.
 
+
+## Secure Development & Zero-Day Resilience
+- [ ] [ASD-001–027](../../AI-GENERATED-CODE-SECURITY.md) stage/control matrix and independent review documented.
+- [ ] Agent privileges, dependencies and protected gates verified.
+- [ ] External evidence bound to candidate; pending mandatory checks block production unless formally risk-accepted.
+- [ ] Runtime containment, vulnerability monitoring and zero-day response verified according to risk.
+
 ## Release Gate
 - [ ] Production Readiness Review approved.
 - [ ] Change record / implementation plan complete.

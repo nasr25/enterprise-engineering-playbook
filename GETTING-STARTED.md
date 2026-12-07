@@ -104,6 +104,10 @@ Higher-risk systems require stronger evidence, not merely more paperwork.
 
 AI coding assistants may help produce code, tests, documentation, and analysis, but they must follow the playbook. Generated output must be reviewed like human-written code and must not introduce hidden external calls, secrets, hardcoded business roles, insecure dependencies, unapproved telemetry, or bypasses around testing/security gates.
 
+## Environment-Aware Security Validation
+
+Apply [ASD-001–027](AI-GENERATED-CODE-SECURITY.md). Define local versus external security checks, owners, candidate identity and protected release gates. Missing external tools do not by themselves stop authorized development; record deferred checks and obtain applicable evidence before production approval. Preserve existing local gates and stricter policy.
+
 ## 9. Exceptions
 
 If a rule cannot be met, document:

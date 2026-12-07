@@ -25,3 +25,7 @@
 - **AI-108 — Incident Handling:** AI security incidents MUST integrate with enterprise incident response and preserve relevant forensic evidence.
 - **AI-109 — Emergency Disable:** High-risk AI capabilities MUST have a controlled mechanism to disable model access, retrieval, tools, or autonomous actions.
 - **AI-110 — Security Regression:** Security controls MUST be revalidated after material model, provider, retrieval, prompt, or tool changes.
+
+## Development Agent Boundary
+
+AI-assisted software development follows [ASD-001–027](../../AI-GENERATED-CODE-SECURITY.md) independently of whether the product contains AI. Protect development agents against untrusted instructions, excessive privileges and unauthorized data transfer.
