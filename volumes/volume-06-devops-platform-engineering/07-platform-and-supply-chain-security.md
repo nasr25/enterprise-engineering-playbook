@@ -28,3 +28,6 @@
 - Artifact signatures
 - Runner trust design
 - Dependency and patch inventory
+## Environment-Aware Security Gates
+
+Apply [ASD-011–020](../../AI-GENERATED-CODE-SECURITY.md). Assign external scans to an approved protected stage when unavailable locally, bind reports to the candidate, and prevent promotion with missing mandatory evidence. Preserve DO-115–118 and protect pipeline policies from developer/agent bypass.
