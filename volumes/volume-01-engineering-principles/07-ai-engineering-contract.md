@@ -30,6 +30,10 @@ AI-generated changes **SHOULD** be limited to the smallest coherent scope that s
 
 AI-generated or AI-modified output **MUST** be independently validated using appropriate tests, scans, review, compilation, schema validation, or runtime evidence.
 
+## Secure Development Extension
+
+Apply [ASD-001–027](../../AI-GENERATED-CODE-SECURITY.md) for agent isolation, independent review, risk-based human approval, and environment-aware security validation. A second AI reviewer is permitted but cannot independently authorize production or replace required evidence.
+
 ## Required Agent Behavior
 
 AI agents **MUST**:
@@ -41,7 +45,7 @@ AI agents **MUST**:
 - Add or update tests when behavior changes.
 - Perform impact analysis for interfaces, schemas, permissions, and dependencies.
 - Document security, compatibility, migration, and rollback implications.
-- Stop and report when required evidence or access is unavailable.
+- Stop the affected action and report when required evidence or access is unavailable; continue unrelated authorized development when external security verification is deferred under the approved stage matrix.
 
 ## Prohibited Agent Behavior
 
