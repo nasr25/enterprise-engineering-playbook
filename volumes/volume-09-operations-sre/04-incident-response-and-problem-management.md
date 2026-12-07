@@ -25,3 +25,7 @@
 - **SRE-088 — Incident Metrics:** Organizations SHOULD track meaningful metrics such as detection, acknowledgement, mitigation, restoration, and recurrence.
 - **SRE-089 — Learning Distribution:** Relevant incident learnings SHOULD be shared across teams with similar technologies or risks.
 - **SRE-090 — Review Effectiveness:** Incident processes and corrective-action quality MUST be periodically reviewed for effectiveness.
+
+## Zero-Day Response
+
+Apply [ASD-021–027](../../AI-GENERATED-CODE-SECURITY.md) to affected-version inventory, temporary mitigations, virtual patching where applicable, containment, emergency change approval, recovery and security regression verification.
