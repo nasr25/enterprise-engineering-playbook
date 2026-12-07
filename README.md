@@ -67,6 +67,7 @@ For every new project:
 | AI Engineering | `AI` |
 | Operations / SRE | `SRE` |
 | Mobile Application Engineering | `MOB` |
+| Secure development and zero-day resilience | `ASD` |
 
 ## Non-Negotiable Engineering Positions
 
@@ -97,6 +98,10 @@ Every project MUST assess the following controls and provide evidence for applic
 | Broken access control | ARC-153, BE-028–038, TST-077 |
 
 See [Password Security, Credential Lifecycle and MFA](volumes/volume-03-backend-engineering/12-password-security-credential-lifecycle-and-mfa.md) and the [Project Master Engineering Checklist](volumes/volume-10-enterprise-templates-checklists/11-project-master-engineering-checklist.md).
+
+## AI-Assisted Secure Development & Zero-Day Resilience
+
+See [ASD-001–027](AI-GENERATED-CODE-SECURITY.md). All code requires risk-based independent validation; development agents require bounded privileges and protected security gates. External security tools may be unavailable locally without stopping authorized development. Required evidence remains mandatory before production promotion; missing evidence is not a pass. No vendor or zero-day immunity is implied.
 
 ## Governance
 
