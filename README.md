@@ -110,3 +110,7 @@ Normative requirements use stable rule identifiers. Deviations require a documen
 ## Database Engineering — Design, Performance and Scalability
 
 [Volume 05](volumes/volume-05-database-engineering/README.md) covers DB-001–237 across 14 chapters, including relational design, advanced indexing, query budgets, migration compatibility, database testing and evidence-driven scaling. No cache, replica, partition or shard is mandatory without workload justification.
+
+## Engineering Harness — local pilot
+
+See [private-use pilot](harness/README.md) for the portable skill build, structural validation and evaluation plan. The playbook remains authoritative; no public release or runtime enforcement is implied.
