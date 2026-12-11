@@ -9,3 +9,6 @@
 ## Required Evidence
 
 A production database review should include the logical model, physical model, data dictionary, representative execution plans, growth forecast, privilege matrix, migration plan, backup and restore evidence, DR evidence, monitoring dashboard, alert definitions, retention schedule, and support runbook.
+## Extended design and performance evidence
+
+Assess DB-161–237 using the five implementation chapters. Record ERD/data dictionary, engine compatibility matrix, critical query inventory, representative plans, latency/throughput budgets, load and concurrency evidence, migration safety, capacity forecast and justified scaling decisions. External checks may be deferred under ASD-011–020; mandatory production evidence remains required.

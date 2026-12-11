@@ -20,9 +20,15 @@ These standards apply to relational databases, document databases, key-value sto
 8. [Specialized Data Platforms and Pipelines](08-specialized-platforms-and-pipelines.md)
 9. [Database Engineering Review Checklist](09-database-engineering-review-checklist.md)
 
+10. [Relational Database Design Standards](10-relational-database-design-standards.md)
+11. [Advanced Indexing and Query Optimization](11-advanced-indexing-and-query-optimization.md)
+12. [Database Migrations and Version Compatibility](12-database-migrations-and-version-compatibility.md)
+13. [Database Testing and Quality Gates](13-database-testing-and-quality-gates.md)
+14. [Database Design Patterns and Scalability](14-database-design-patterns-and-scalability.md)
+
 ## Rule Namespace
 
-Rules in this volume use the `DB` prefix and cover `DB-001` through `DB-160`.
+Rules in this volume use the `DB` prefix and cover `DB-001` through `DB-237`.
 
 ## Core Position
 
