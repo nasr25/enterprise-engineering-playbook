@@ -34,6 +34,10 @@ Use this as the final cross-volume gate. Detailed evidence SHOULD link to the ap
 - [ ] Migrations are controlled and production-safe.
 - [ ] Backup, restore, retention, and deletion are verified.
 
+- [ ] DB-161–237: relational design, Unicode/collation, engine compatibility, critical query plans and performance budgets assessed.
+- [ ] Representative load/concurrency, growth and migration tests support production readiness; deferred external evidence tracked separately.
+- [ ] Caching, replicas, partitioning and sharding justified by measured workload where used.
+
 ## Security
 - [ ] Threat model completed.
 - [ ] Least privilege applied end to end.
