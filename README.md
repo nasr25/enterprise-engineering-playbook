@@ -106,3 +106,7 @@ See [ASD-001–027](AI-GENERATED-CODE-SECURITY.md). All code requires risk-based
 ## Governance
 
 Normative requirements use stable rule identifiers. Deviations require a documented exception with owner, rationale, risk, compensating controls, and expiry/review date. Changes to the playbook should be proposed through pull requests and reviewed before merging into the default branch.
+
+## Database Engineering — Design, Performance and Scalability
+
+[Volume 05](volumes/volume-05-database-engineering/README.md) covers DB-001–237 across 14 chapters, including relational design, advanced indexing, query budgets, migration compatibility, database testing and evidence-driven scaling. No cache, replica, partition or shard is mandatory without workload justification.
