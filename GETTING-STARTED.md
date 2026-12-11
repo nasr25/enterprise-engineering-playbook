@@ -76,6 +76,8 @@ Before production:
 - validate execution plans for high-impact queries;
 - define migration, rollback/roll-forward, retention, backup, and restore behavior.
 
+Before material database implementation, assess [DB-161–237](volumes/volume-05-database-engineering/README.md): ERD, data dictionary, constraints, critical query inventory, performance budgets, engine compatibility, migration and capacity strategy. Use approved local substitutes when necessary; record target verification pending under ASD-011–020.
+
 ## 6. Security Baseline
 
 At minimum:
