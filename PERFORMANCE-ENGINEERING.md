@@ -53,3 +53,7 @@ For each applicable item record: control number, owner, applicability/status, ta
 ## Priority and Trade-offs
 
 Start with measured bottlenecks (query plans/N+1, unnecessary requests, oversized payloads, critical rendering, timeouts and capacity) before adding infrastructure. Validate compression and caching at the deployed ingress. On isolated/on-premise environments, approved internal caches, reverse proxies and observability backends are valid alternatives to public SaaS/CDNs. Do not expose telemetry or protected data to unapproved external services.
+
+## Database implementation extension
+
+Apply [Volume 05 DB-161–237](volumes/volume-05-database-engineering/README.md) for query inventories, index tradeoffs, workload-specific latency and throughput budgets, representative load tests, compatibility and evidence-driven scaling. Avoid speculative tuning and universal latency targets.
