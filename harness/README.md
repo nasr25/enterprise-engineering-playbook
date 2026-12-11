@@ -2,7 +2,7 @@
 
 Phase 1: portable skill, local packaging, rule inventory and deterministic structural validation. This is not a runtime sandbox, policy enforcement engine or agent orchestrator.
 
-The Markdown playbook remains authoritative. Generated inventory records rule IDs, exact source text and source paths; it does not infer severity, applicability or pass/fail. Future reviewed policy metadata and validators must distinguish automated evidence from human judgment.
+The Markdown playbook remains authoritative. Generated inventory records rule IDs, source paths and line locations; it does not infer severity, applicability or pass/fail. Future reviewed policy metadata and validators must distinguish automated evidence from human judgment.
 
 Build using Python 3.10+ standard library:
 ```sh
